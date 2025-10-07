@@ -1,0 +1,23 @@
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: inline-block;
+}
+
+.form-label {
+    font-size: 20px;
+    margin-right: 2%;
+    text-align: center;
+    background-color: purple;
+    color: #f3952a;
+    padding: 10px;
+    font-size: 22px;
+}
+
+.input-label {
+    text-align: center;
+    background-color: #f3952a;
+    color: purple;
+}

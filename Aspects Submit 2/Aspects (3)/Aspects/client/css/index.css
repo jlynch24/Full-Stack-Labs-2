@@ -1,0 +1,46 @@
+body {
+    background-image: url("../images/AdobeStock_308100489-718x523.jpg");
+    background-size: cover;
+    background-color: #f3952a;
+}
+
+/* The Main Page */
+
+.title {
+    margin-left: 10%;
+    font-size: 50px;
+    text-align: center;
+    background-color: purple;
+    color:#f3952a;
+    letter-spacing: 15px;
+    font-family: Garamond;
+}
+
+.link-container {
+    margin-top: 30px;
+	margin-bottom: 30px;
+    margin-left: 8%;
+    text-align: center;
+    background-color: purple;
+    padding: 20px;
+}
+
+.link {
+    font-size: 20px;
+    margin-right: 2%;
+    text-align: center;
+    background-color: #f3952a;
+    padding: 10px;
+}
+
+/* Link Colors */
+
+a {
+    color: purple;
+}
+
+a:visited {
+    color: orangered;
+}
+
+/* Image */

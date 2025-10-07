@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zuonaut Aspect Database - Write Data</title>
+    <link rel="stylesheet" href="client\css\index.css">
+    <link rel="stylesheet" href="client\css\write-data.css">
+</head>
+<body>
+    <main>
+        <section> <!--hold links-->
+            <div class="title">Zuonaut</div>
+            <h1 class="title">J Lynch / The Aspect Database</h1>
+            <div class="link-container"> 
+                <a class="link" href="index.html">Home</a>
+                <a class="link" href="write-data.html">Enter Data</a>
+                <a class="link" href="view-data.html">View Data</a>
+                <a class="link" href="Example.com">Browse Data</a>
+            </div>
+        </section>
+
+        <section> <!--gather data-->
+            <form id="data-form">
+                <label class="form-label" for="name">Aspect Name</label>
+                <input class="input-label" type="text" id="name" name="name"><br>
+
+                <label class="form-label" for="source">Aspect Source</label>
+                <input class="input-label" type="text" id="source" name="source"><br>
+
+                <label class="form-label" for="type">Aspect Type</label>
+                <input class="input-label" type="text" id="type" name="type"><br>
+
+                <label class="form-label" for="level">Aspect Level</label>
+                <input class="input-label" type="number" id="level" name="level"><br>
+
+                <label class="form-label" for="text">Aspect Text</label>
+                <input class="input-label" type="text" id="text" name="text"><br>
+            </form>
+        </section>
+        
+        <section> <!--Buttons-->
+            <button type="button" id="submit-button">Submit</button>
+            <button type="button" id="clear-button">Clear</button>
+        </section>
+    </main>
+
+    <script src="view-data.js"></script>
+</body>
+</html>
